@@ -1,1 +1,1 @@
-[Atari 800]
+* [[Atari 800|Atari 800]]
