@@ -16,8 +16,8 @@
 
 ## Basic:
 
-| Basic Revision | Known Filenames under which the ROM can be found                        |
-|----------------|-------------------------------------------------------------------------|
-| Basic Rev A    | REVA.ROM<br/>BASIC Revision A (19xx)(Atari)(400-800).rom                |
-| Basic Rev B    | REVB.ROM<br/>BASIC Revision B (19xx)(Atari)(XL).rom                     | 
-| Basic Rev C    | REVC.ROM<br/>BASIC Revision C (19xx)(Atari)(XL-XE).rom<br/>ataribas.rom |
+| Basic Revision | .atari800.cfg | Known Filenames under which the ROM can be found                                       |
+|----------------|---------------|----------------------------------------------------------------------------------------|
+| A              | ROM_BASIC_A   | REVA.ROM<br/>BASIC Revision A (19xx)(Atari)(400-800).rom                               |
+| B              | ROM_BASIC_B   | REVB.ROM<br/>BASIC Revision B (19xx)(Atari)(XL).rom                                    | 
+| C              | ROM_BASIC_C   | REVC.ROM<br/>BASIC Revision C (19xx)(Atari)(XL-XE).rom<br/>ataribas.rom<br/>65XEM2.rom |
