@@ -5,3 +5,11 @@
 * http://www.emulators.com/freefile/pcxf380.zip
 * https://prdownloads.sourceforge.net/atari800xf25.zip
 * http://www.mega-hz.de/ATARI/ATARI%208Bit/Hardware/EPROMs/OS/
+
+## Basic:
+
+| Basic Revision | Known Filenames under which the ROM can be found                        |
+|----------------|-------------------------------------------------------------------------|
+| Basic Rev A    | REVA.ROM<br/>BASIC Revision A (19xx)(Atari)(400-800).rom                |
+| Basic Rev B    | REVB.ROM<br/>BASIC Revision B (19xx)(Atari)(XL).rom                     | 
+| Basic Rev C    | REVC.ROM<br/>BASIC Revision C (19xx)(Atari)(XL-XE).rom<br/>ataribas.rom |
